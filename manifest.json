@@ -1,0 +1,14 @@
+{
+	"id": "kittycord.kittycord-candy",
+	"name": "Kittycord Candy",
+	"description": "Midnight OLED black & Hello Kitty rose-pink theme for Unbound Android.",
+	"authors": [
+		{
+			"name": "Kittycord",
+			"id": "000000000000000000"
+		}
+	],
+	"version": "1.3.0",
+	"icon": "PaintPaletteIcon",
+	"main": "bundle.json"
+}
